@@ -1,0 +1,6 @@
+{
+  "name": "Mapas Mentais de Farmacologia",
+  "description": "Entenda e revise mais de 200 medicamentos em até 10 minutos por fármaco com o Método de Revisão Farmacológica Visual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
